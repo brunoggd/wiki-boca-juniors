@@ -46,3 +46,5 @@ Practicar JavaScript y profundizar en el consumo de APIs REST, la manipulación 
 **Bruno González**
 
 Estudiante de la Tecnicatura Universitaria en Programación.
+
+[GitHub](https://github.com/brunoggd)
