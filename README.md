@@ -19,6 +19,24 @@ El proyecto busca ofrecer una interfaz donde consultar información del club med
 - Fetch API
 - [TheSportsDB API](https://www.thesportsdb.com/)
 
+## ⚙️ Ejecución del proyecto
+
+1. Clonar el repositorio:
+
+   ```bash
+   git clone https://github.com/brunoggd/wiki-boca-juniors.git
+   ```
+
+2. Ingresar a la carpeta:
+
+   ```bash
+   cd wiki-boca-juniors
+   ```
+
+3. Abrir el archivo `index.html` en el navegador.
+
+No se requiere instalar dependencias adicionales.
+
 ## 🎯 Objetivo del proyecto
 
 Practicar JavaScript y profundizar en el consumo de APIs REST, la manipulación dinámica del DOM y la presentación de información obtenida desde servicios externos.
